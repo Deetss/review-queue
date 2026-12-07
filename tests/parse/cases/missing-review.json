@@ -1,0 +1,5 @@
+{
+  "session_id": "s2",
+  "cwd": "/home/alex/code/review-queue",
+  "last_assistant_message": "see <user_review>docs/does-not-exist-xyz.md</user_review> and <user_review>README.md</user_review>"
+}
